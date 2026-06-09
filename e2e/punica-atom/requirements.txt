@@ -77,7 +77,7 @@ sentencepiece==0.1.99
 SimpleWebSocketServer==0.1.2
 sympy==1.12
 tokenizers==0.13.3
-torch==2.0.1
+torch==2.8.0
 tqdm==4.66.1
 transformers==4.33.2
 triton==2.0.0
